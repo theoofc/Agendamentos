@@ -1,0 +1,6 @@
+{
+  "name": "Cardápio Online e Delivery",
+  "description": "Sistema completo de cardápio digital, carrinho de compras com opcionais, finalização de pedidos via WhatsApp e painel administrativo.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
